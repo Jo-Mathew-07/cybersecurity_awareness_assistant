@@ -183,8 +183,8 @@ All numbers below come from actual runs and are inserted by `src/make_report.py`
 After `streamlit run app.py`, take screenshots of (a) a cited answer and (b) a refusal, save them as `results/app_answer.png` and `results/app_refusal.png`, and reference them here:
 
 ```markdown
-![Cited answer](results/app_answer.png)
-![Refusal](results/app_refusal.png)
+![Cited answer](results/app_answer.jpg)
+![Refusal](results/app_refusal.jpg)
 ```
 
 ## 10. Testing
