@@ -1,0 +1,11 @@
+doc_id,title,publisher,url,type,notes
+cisa_phishing_guidance,Phishing Guidance: Stopping the Attack Cycle at Phase One,CISA / NSA / FBI / MS-ISAC,https://www.cisa.gov/sites/default/files/2023-10/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One_508c.pdf,pdf,Joint guidance Oct 2023
+cisa_sow_4_easy_ways,Secure Our World: 4 Easy Ways to Stay Safe Online (tip sheet),CISA,https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf,html,Tip sheet
+cisa_phishing_resistant_mfa,Fact Sheet: Implementing Phishing-Resistant MFA,CISA,https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf,pdf,Fact sheet
+cisa_sow_strong_passwords,Secure Our World: Use Strong Passwords,CISA,https://www.cisa.gov/secure-our-world/use-strong-passwords,html,Web page
+cisa_sow_recognize_report_phishing,Secure Our World: Recognize and Report Phishing,CISA,https://www.cisa.gov/secure-our-world/recognize-and-report-phishing,html,Web page
+cisa_sow_turn_on_mfa,Secure Our World: Turn on MFA,CISA,https://www.cisa.gov/secure-our-world/turn-mfa,html,Web page
+cisa_sow_update_software,Secure Our World: Update Software,CISA,https://www.cisa.gov/secure-our-world/update-software,html,Web page
+cisa_require_strong_passwords,Require Strong Passwords (Secure Your Business),CISA,https://cisa.gov/require-strong-passwords,html,Web page
+cisa_secure_your_business,Secure Your Business,CISA,https://www.cisa.gov/secure-your-business,html,Web page
+nist_sp_800_63b_4,NIST SP 800-63B-4: Digital Identity Guidelines - Authentication and Authenticator Management,NIST,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf,pdf,Final July 2025 (long document)

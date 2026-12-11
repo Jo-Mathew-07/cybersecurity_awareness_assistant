@@ -1,0 +1,19 @@
+# Secrets
+.env
+# Downloaded source documents and local model cache (regenerable)
+data/raw/
+.model_cache/
+# Vector index (regenerable with: python -m src.build_index)
+index/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

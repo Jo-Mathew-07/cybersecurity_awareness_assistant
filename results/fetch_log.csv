@@ -1,0 +1,11 @@
+doc_id,url,status,bytes,sha256,retrieved_at,error
+cisa_phishing_guidance,https://www.cisa.gov/sites/default/files/2023-10/Phishing%20Guidance%20-%20Stopping%20the%20Attack%20Cycle%20at%20Phase%20One_508c.pdf,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_sow_4_easy_ways,https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_phishing_resistant_mfa,https://www.cisa.gov/sites/default/files/publications/fact-sheet-implementing-phishing-resistant-mfa-508c.pdf,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_sow_strong_passwords,https://www.cisa.gov/secure-our-world/use-strong-passwords,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_sow_recognize_report_phishing,https://www.cisa.gov/secure-our-world/recognize-and-report-phishing,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_sow_turn_on_mfa,https://www.cisa.gov/secure-our-world/turn-mfa,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_sow_update_software,https://www.cisa.gov/secure-our-world/update-software,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_require_strong_passwords,https://cisa.gov/require-strong-passwords,failed,0,,2026-12-10 13:22 UTC,HTTP Error 403: Forbidden
+cisa_secure_your_business,https://www.cisa.gov/secure-your-business,failed,0,,2026-12-10 13:23 UTC,HTTP Error 403: Forbidden
+nist_sp_800_63b_4,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-63B-4.pdf,downloaded,993734,d9ab89576b5ae2cfb3ba37781110788dea27a85a5079496dbfc1a79834670afd,2026-12-10 13:23 UTC,

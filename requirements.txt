@@ -1,0 +1,14 @@
+# Version ranges verified by installing and running the test-suite (see README).
+# Run `pip freeze > requirements-lock.txt` after a clean install to pin exact versions.
+numpy>=1.26,<3
+faiss-cpu>=1.8,<2
+fastembed>=0.4,<1
+pypdf>=4,<7
+beautifulsoup4>=4.12,<5
+google-genai>=1.0,<5
+streamlit>=1.35,<2
+matplotlib>=3.8,<4
+python-dotenv>=1.0,<2
+reportlab>=4.0,<6
+pillow>=10
+pytest>=8,<10

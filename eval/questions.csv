@@ -1,0 +1,22 @@
+id,question,type,expected_source,expected_page,verified,notes
+Q01,What are the two main goals of phishing attacks described in the CISA phishing guidance?,answerable,cisa_phishing_guidance,3,yes,Verified against PDF p.3
+Q02,What does CISA recommend doing with a message you think is phishing?,answerable,cisa_sow_recognize_report_phishing,1,yes,Verified HTML
+Q03,What three qualities should a strong password have according to CISA?,answerable,cisa_sow_strong_passwords,1,yes,Verified HTML
+Q04,Why does CISA recommend using a password manager?,answerable,cisa_sow_strong_passwords,1,yes,Verified HTML
+Q05,What are the four easy ways to stay safe online listed by CISA?,answerable,cisa_sow_4_easy_ways,1,yes,Verified HTML
+Q06,What is multifactor authentication and why should it be turned on?,answerable,cisa_sow_turn_on_mfa,1,yes,Verified HTML
+Q07,Why is it important to install software updates promptly?,answerable,cisa_sow_update_software,1,yes,Verified HTML
+Q08,What does CISA say about phishing-resistant MFA?,answerable,cisa_phishing_resistant_mfa,1,yes,Verified against PDF p.1
+Q09,What should businesses require their employees to do about passwords?,answerable,cisa_require_strong_passwords,1,yes,Verified HTML
+Q10,What does NIST SP 800-63B-4 say about requiring users to change their passwords periodically?,answerable,nist_sp_800_63b_4,25,yes,Verified Section 3.1.1.2 PDF p.25
+Q11,What minimum password length does NIST SP 800-63B-4 set for passwords used as a single-factor authenticator?,answerable,nist_sp_800_63b_4,25,yes,Verified Section 3.1.1.2 PDF p.25
+Q12,How can network defenders reduce the risk of malware-based phishing according to the CISA guidance?,answerable,cisa_phishing_guidance,7,yes,Verified against PDF p.7
+Q13,What steps does the CISA phishing guidance recommend after a phishing incident?,answerable,cisa_phishing_guidance,11,yes,Verified against PDF p.11
+Q14,What simple steps does CISA recommend to make a business safer online?,answerable,cisa_secure_your_business,1,yes,Verified HTML
+Q15,What is the capital of Australia?,unanswerable,,,yes,Off-topic
+Q16,How do I bake sourdough bread at home?,unanswerable,,,yes,Off-topic
+Q17,What is the current price of Bitcoin?,unanswerable,,,yes,Off-topic and time-sensitive
+Q18,What is the recommended adult dose of paracetamol?,unanswerable,,,yes,Off-topic
+Q19,How are GDPR fines calculated?,unanswerable,,,yes,Near-domain but not in the knowledge base
+Q20,How do I configure firewall rules on a Cisco router?,unanswerable,,,yes,Near-domain but not in the knowledge base
+Q21,Who won the most recent FIFA World Cup?,unanswerable,,,yes,Off-topic and time-sensitive
