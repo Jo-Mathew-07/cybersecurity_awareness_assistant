@@ -1,6 +1,6 @@
 """Streamlit demo: ask cybersecurity-awareness questions answered from CISA / NIST guidance.
 
-Run:  streamlit run app.py   (after `python -m src.fetch_sources` and `python -m src.build_index`)
+Run:  streamlit run app.py
 """
 import streamlit as st
 
