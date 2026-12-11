@@ -1,4 +1,4 @@
-The full evaluation on 21 questions (14 answerable, 7 unanswerable) achieved 92.9% document-level retrieval hit@4 (MRR 0.821), 90.5% overall answer-versus-refuse decision accuracy, 100% abstention on unanswerable questions, and 100% valid citation formatting with zero runtime errors and a mean latency of 3.77 seconds per query.
+The full evaluation on 21 questions (14 answerable, 7 unanswerable) achieved 92.9% document-level retrieval hit@4 (MRR 0.821), 90.5% overall answer-versus-refuse decision accuracy, 100% abstention on unanswerable questions, and 100% valid citation formatting with zero runtime errors and a mean latency of 4.72 seconds per query.
 
 A clear similarity gap emerged between answerable queries (top-1 scores from 0.75 to 0.89, mean 0.806) and unanswerable queries (0.46 to 0.69, mean 0.562). Setting MIN_SCORE to 0.72 cleanly separated both groups at Stage 1, blocking all 7 off-topic and near-domain unanswerable questions (including GDPR fines and Cisco router configuration) without consuming LLM API quota.
 
